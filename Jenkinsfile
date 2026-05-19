@@ -3,9 +3,8 @@ pipeline {
     stages {
         stage('Desplegar CV') {
             steps {
-                sh 'mkdir -p userContent/cv'
-                sh 'cp index.php userContent/cv/'
-                echo '¡CV desplegado con éxito en el almacenamiento público de Jenkins!'
+                // Solo mostramos un mensaje, el archivo ya se queda guardado en el workspace automáticamente al clonar
+                echo '¡CV disponible en el Workspace de Jenkins!'
             }
         }
     }
