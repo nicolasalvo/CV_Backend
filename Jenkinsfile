@@ -3,9 +3,9 @@ pipeline {
     stages {
         stage('Desplegar CV') {
             steps {
-                sh 'mkdir -p /var/www/html/cv_site'
-                sh 'cp index.php /var/www/html/cv_site/'
-                echo '¡CV desplegado con éxito en Apache!'
+                sh 'mkdir -p userContent/cv'
+                sh 'cp index.php userContent/cv/'
+                echo '¡CV desplegado con éxito en el almacenamiento público de Jenkins!'
             }
         }
     }
