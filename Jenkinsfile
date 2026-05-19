@@ -3,8 +3,8 @@ pipeline {
     stages {
         stage('Desplegar CV') {
             steps {
-                // Solo mostramos un mensaje, el archivo ya se queda guardado en el workspace automáticamente al clonar
-                echo '¡CV disponible en el Workspace de Jenkins!'
+                sh 'cp index.php /var/www/html/cv_site/'
+                echo '¡CV desplegado correctamente en Apache!'
             }
         }
     }
